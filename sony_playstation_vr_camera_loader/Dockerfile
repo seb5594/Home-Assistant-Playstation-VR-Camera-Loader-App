@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.24-2026.11.0
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
 # The official versioned image lets BuildKit select and verify the target-platform binary.
 FROM ghcr.io/alexxit/go2rtc:1.10.0 AS go2rtc
