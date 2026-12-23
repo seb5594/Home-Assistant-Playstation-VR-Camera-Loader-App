@@ -261,7 +261,9 @@ class WebTests(unittest.TestCase):
 
     def test_page_has_no_external_resources_or_tracking(self):
         page = (helpers.SOURCE / 'web_ui.html').read_text()
-        self.assertFalse(re.search(r'(src|href)="(https?:)?//', page))
+        # Links in the footer load nothing until someone follows them.
+        without_links = re.sub(r'<a\s[^>]*>', '', page)
+        self.assertFalse(re.search(r'(src|href)="(https?:)?//', without_links))
         self.assertNotIn('diagnostics.json', page)
         for key in re.findall(r'data-t="(\w+)"', page):
             self.assertIn(f'{key}:', page.split('de: {')[1], f'German text missing for {key}')
