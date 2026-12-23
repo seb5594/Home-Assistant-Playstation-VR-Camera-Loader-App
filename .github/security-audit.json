@@ -1,0 +1,9 @@
+{
+    "accepted": [
+        {
+            "rule": "B104",
+            "path": "sony_playstation_vr_camera_loader/src/python/psvr-services/web.py",
+            "reason": "Ingress reaches the page over the network of the container; only the Supervisor and the app itself get an answer"
+        }
+    ]
+}
