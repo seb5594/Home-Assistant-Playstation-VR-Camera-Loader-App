@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0-beta.7
+
+* Rebuild on the stable Home Assistant Base 2026.12.0 (Alpine 3.25).
+
 ## 1.0.0-beta.6
 
 * Update the base image and packaged dependencies to available release versions; restore reproducible CI builds.

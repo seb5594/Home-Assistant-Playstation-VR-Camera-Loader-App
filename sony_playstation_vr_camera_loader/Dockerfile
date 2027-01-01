@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25-2026.12.0
 
 # The official versioned image lets BuildKit select and verify the target-platform binary.
 FROM ghcr.io/alexxit/go2rtc:1.11.0 AS go2rtc
@@ -38,7 +38,7 @@ RUN apk add --no-cache \
     ffmpeg \
     jq
 
-ARG BUILD_VERSION=1.0.0-beta.6
+ARG BUILD_VERSION=1.0.0-beta.7
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \
     org.opencontainers.image.title="Home Assistant App: Sony PlayStation VR Camera Loader" \
